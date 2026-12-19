@@ -1,0 +1,165 @@
+/* BOOK APPOINTMENT PAGE */
+
+.booking-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    #080d1c,
+    #111b38,
+    #17102d
+  );
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+}
+
+.booking-container h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-top: 25px;
+}
+
+.booking-container > p {
+  text-align: center;
+  color: #a5b4cc;
+  margin-bottom: 25px;
+}
+
+/* BOOKING FORM */
+
+.booking-form-container {
+  max-width: 550px;
+  margin: 25px auto;
+  padding: 30px;
+  background: #1e294b;
+  border: 1px solid #6366f155;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px #00000045;
+}
+
+.booking-form-container h2 {
+  text-align: center;
+  color: #c4b5fd;
+  margin-bottom: 25px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-form label {
+  font-weight: bold;
+  color: #e2e8f0;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 13px;
+  background: #111b38;
+  color: #ffffff;
+  border: 1px solid #6366f1;
+  border-radius: 7px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.booking-form input::placeholder {
+  color: #94a3b8;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 8px #a78bfa55;
+}
+
+.booking-form select option {
+  background: #1e294b;
+  color: #ffffff;
+}
+
+/* SUBMIT BUTTON */
+
+.booking-form button {
+  margin-top: 15px;
+  padding: 14px;
+  background: linear-gradient(135deg, #6366f1, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-form button:hover {
+  background: linear-gradient(135deg, #4f46e5, #7e22ce);
+  transform: translateY(-2px);
+}
+
+/* BOOKING CONFIRMATION */
+
+.booking-confirmation {
+  max-width: 550px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #151f3b;
+  border: 1px solid #6366f155;
+  border-left: 5px solid #a78bfa;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #00000035;
+}
+
+.booking-confirmation h2,
+.booking-confirmation h3 {
+  color: #c4b5fd;
+}
+
+.booking-confirmation p {
+  color: #e2e8f0;
+  padding: 5px 0;
+}
+
+/* TOKEN NUMBER */
+
+.token-number {
+  text-align: center;
+  font-size: 45px;
+  color: #c4b5fd;
+  background: #202c50;
+  border: 1px solid #6366f155;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  letter-spacing: 3px;
+}
+
+.booking-confirmation h2 {
+  text-align: center;
+}
+
+.booking-confirmation h3 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .booking-container {
+    padding: 15px;
+  }
+
+  .booking-form-container {
+    padding: 20px;
+  }
+
+  .token-number {
+    font-size: 35px;
+  }
+}

@@ -1,0 +1,194 @@
+/* ADMIN DASHBOARD */
+
+.admin-container {
+  min-height: 100vh;
+  padding: 35px;
+  background: linear-gradient(135deg, #080d1c, #111b38, #17102d);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+}
+
+.back-home {
+  display: inline-block;
+  color: #c4b5fd;
+  text-decoration: none;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.admin-container h1 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 34px;
+}
+
+.admin-container > p {
+  text-align: center;
+  color: #a5b4cc;
+  margin-top: 10px;
+}
+
+/* STATISTICS */
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 35px 0;
+}
+
+.admin-card {
+  background: #1e294b;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #6366f155;
+  box-shadow: 0 8px 25px #00000035;
+}
+
+.admin-card h3 {
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+.admin-card h2 {
+  color: #a78bfa;
+  font-size: 32px;
+  margin-top: 12px;
+}
+
+/* APPOINTMENT TABLE */
+
+.admin-table-section {
+  background: #151f3b;
+  padding: 28px;
+  border-radius: 18px;
+  margin-top: 30px;
+  border: 1px solid #6366f155;
+  box-shadow: 0 10px 35px #00000035;
+}
+
+.admin-table-section h2 {
+  color: #c4b5fd;
+  margin-bottom: 20px;
+}
+
+/* FILTER */
+
+.admin-table-section label {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.admin-table-section select {
+  padding: 11px 15px;
+  margin: 15px 0 20px 10px;
+  background: #202c50;
+  color: #ffffff;
+  border: 1px solid #818cf8;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* TABLE */
+
+.admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.admin-table-wrapper table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  background: #1e294b;
+}
+
+.admin-table-wrapper th,
+.admin-table-wrapper td {
+  padding: 16px 14px;
+  text-align: left;
+  border-bottom: 1px solid #ffffff20;
+  white-space: nowrap;
+  color: #f8fafc;
+  font-size: 14px;
+  visibility: visible;
+  opacity: 1;
+}
+
+.admin-table-wrapper th {
+  background: #433878;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.admin-table-wrapper tbody tr {
+  background: #1e294b;
+}
+
+.admin-table-wrapper tbody tr:nth-child(even) {
+  background: #263354;
+}
+
+.admin-table-wrapper tbody tr:hover {
+  background: #343765;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+  padding: 9px 16px;
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background: #991b1b;
+}
+
+/* NO DATA */
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #cbd5e1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-container {
+    padding: 18px 12px;
+  }
+
+  .admin-container h1 {
+    font-size: 27px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .admin-card {
+    padding: 17px;
+  }
+
+  .admin-table-section {
+    padding: 15px;
+  }
+
+  .admin-table-wrapper table {
+    min-width: 950px;
+  }
+}

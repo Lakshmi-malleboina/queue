@@ -1,0 +1,210 @@
+/* ==============================
+   SMARTQ - APP CSS
+   PREMIUM DARK THEME
+================================ */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* COMMON APP STYLES */
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #080d1c,
+    #111b38,
+    #17102d
+  );
+  color: #f8fafc;
+}
+
+/* COUNTER */
+
+.counter {
+  font-size: 16px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #c4b5fd;
+  background: #202c50;
+  border: 1px solid #6366f155;
+  transition: 0.3s;
+  margin-bottom: 24px;
+}
+
+.counter:hover {
+  border-color: #a78bfa;
+}
+
+.counter:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+}
+
+/* NEXT STEPS */
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+  color: #f8fafc;
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid #ffffff20;
+  text-align: left;
+  background: #151f3b;
+  color: #e2e8f0;
+}
+
+#next-steps > div {
+  flex: 1 1 0;
+  padding: 32px;
+}
+
+#next-steps .icon {
+  margin-bottom: 16px;
+  width: 22px;
+  height: 22px;
+  color: #a78bfa;
+}
+
+/* DOCUMENTS */
+
+#docs {
+  border-right: 1px solid #ffffff20;
+}
+
+/* NEXT STEPS LINKS */
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+}
+
+#next-steps ul .logo {
+  height: 18px;
+}
+
+#next-steps ul a {
+  color: #c4b5fd;
+  font-size: 16px;
+  border-radius: 8px;
+  background: #202c50;
+  border: 1px solid #6366f155;
+  display: flex;
+  padding: 8px 12px;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#next-steps ul a:hover {
+  background: #433878;
+  border-color: #a78bfa;
+  box-shadow: 0 5px 20px #7c3aed35;
+}
+
+#next-steps ul a .button-icon {
+  height: 18px;
+  width: 18px;
+}
+
+/* SPACER */
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid #ffffff20;
+}
+
+/* TICKS */
+
+.ticks {
+  position: relative;
+  width: 100%;
+}
+
+.ticks::before,
+.ticks::after {
+  content: "";
+  position: absolute;
+  top: -4.5px;
+  border: 5px solid transparent;
+}
+
+.ticks::before {
+  left: 0;
+  border-left-color: #6366f1;
+}
+
+.ticks::after {
+  right: 0;
+  border-right-color: #6366f1;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1024px) {
+  #center {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+
+  #next-steps {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #next-steps > div {
+    padding: 24px 20px;
+  }
+
+  #docs {
+    border-right: none;
+    border-bottom: 1px solid #ffffff20;
+  }
+
+  #next-steps ul {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #next-steps ul li {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  #next-steps ul a {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  #spacer {
+    height: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  #next-steps ul li {
+    flex: 1 1 100%;
+  }
+}

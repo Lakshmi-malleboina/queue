@@ -1,0 +1,151 @@
+/* QUEUE STATUS PAGE */
+
+.queue-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    #080d1c,
+    #111b38,
+    #17102d
+  );
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+}
+
+.queue-container h1 {
+  text-align: center;
+  color: #ffffff;
+}
+
+.queue-container > p {
+  text-align: center;
+  color: #a5b4cc;
+}
+
+/* QUEUE CARD */
+
+.queue-card {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #1e294b;
+  border: 1px solid #6366f155;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px #00000035;
+}
+
+.queue-card h2 {
+  text-align: center;
+  color: #c4b5fd;
+}
+
+/* TOKEN NUMBER */
+
+.queue-token {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #c4b5fd;
+  background: #202c50;
+  border: 1px solid #6366f155;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.queue-card p {
+  color: #e2e8f0;
+  padding: 6px 0;
+}
+
+/* QUEUE INFORMATION */
+
+.queue-info-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.queue-info-card div {
+  background: #202c50;
+  padding: 15px;
+  border: 1px solid #6366f155;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.queue-info-card h2 {
+  color: #a78bfa;
+  font-size: 30px;
+}
+
+.queue-info-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* QUEUE STATUS */
+
+.queue-status {
+  margin-top: 20px;
+  padding: 13px;
+  text-align: center;
+  color: #c4b5fd;
+  background: #29234f;
+  border: 1px solid #818cf8;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* EMPTY QUEUE */
+
+.queue-empty {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  text-align: center;
+  background: #1e294b;
+  color: #e2e8f0;
+  border: 1px solid #6366f155;
+  border-radius: 12px;
+}
+
+/* BOOK BUTTON */
+
+.queue-book-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #6366f1, #9333ea);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.queue-book-btn:hover {
+  background: linear-gradient(135deg, #4f46e5, #7e22ce);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .queue-container {
+    padding: 18px 12px;
+  }
+
+  .queue-card {
+    padding: 20px;
+  }
+
+  .queue-token {
+    font-size: 35px;
+  }
+
+  .queue-info-card {
+    gap: 10px;
+  }
+}
